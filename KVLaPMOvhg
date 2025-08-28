@@ -1,0 +1,14 @@
+```python
+import random
+
+def generate_random_numbers(n):
+    numbers = []
+    for _ in range(n):
+        numbers.append(random.randint(1, 100))
+    return numbers
+
+if __name__ == "__main__":
+    n = 10
+    random_numbers = generate_random_numbers(n)
+    print(random_numbers)
+```
